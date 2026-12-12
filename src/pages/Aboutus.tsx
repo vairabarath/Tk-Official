@@ -1,6 +1,6 @@
 import { AnimatedCards } from "@/components/AboutUS/animatedCards";
 import { LampContainer } from "@/components/AboutUS/lamp";
-import { ProfileCards } from "@/components/AboutUS/profile";
+import { MeetOurTeam } from "@/components/AboutUS/profile";
 
 import { motion } from "motion/react";
 
@@ -27,9 +27,7 @@ const Aboutus = () => {
       <section className="w-full relative bg-background text-foreground">
         <AnimatedCards />
       </section>
-      <section>
-        <ProfileCards />
-      </section>
+      <MeetOurTeam />
     </div>
   );
 };
