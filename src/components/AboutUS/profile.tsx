@@ -10,35 +10,35 @@ const team = [
     role: "Assistant Manager",
     description:
       "Supports day-to-day operations, team coordination and project planning to ensure smooth execution of company activities.",
-    portrait: { src: yogeshPortrait, width: 900, height: 1082 },
+    portrait: { src: yogeshPortrait, width: 704, height: 846 },
   },
   {
     name: "Bairava Santhosh",
     role: "Assistant Manager",
     description:
       "Assists with task management, internal communication and operational processes to support the company's growth.",
-    portrait: { src: bairavaPortrait, width: 900, height: 1200 },
+    portrait: { src: bairavaPortrait, width: 704, height: 938 },
   },
   {
     name: "Bharath",
     role: "Junior Developer",
     description:
       "Contributes to software development, feature implementation and continuous improvement of digital products.",
-    portrait: { src: bharathPortrait, width: 900, height: 1200 },
+    portrait: { src: bharathPortrait, width: 704, height: 938 },
   },
   {
     name: "Daniel",
     role: "Junior Developer",
     description:
       "Supports application development, debugging and software testing to deliver reliable digital solutions.",
-    portrait: { src: danielPortrait, width: 900, height: 1200 },
+    portrait: { src: danielPortrait, width: 704, height: 938 },
   },
   {
     name: "Joel",
     role: "Junior Developer",
     description:
       "Assists with building and maintaining software features, improving functionality and collaborating with the development team.",
-    portrait: { src: joelPortrait, width: 814, height: 1200 },
+    portrait: { src: joelPortrait, width: 704, height: 1038 },
   },
 ];
 
